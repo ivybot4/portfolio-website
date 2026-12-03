@@ -10,14 +10,23 @@ const cards = [
     categories: ["on-device", "inference", "audio", "python"],
     image: `${import.meta.env.BASE_URL}projects/audio-device.png`,
     github: "https://github.com/ivybot4/on-device-hinglish-asr",
-    // A video file path opens in a modal player; a URL opens in a new tab.
     demo: `${import.meta.env.BASE_URL}demo/demo-nemotron-finetune-v1.mov`,
-    // Video width / height, so the player is the right shape before the file loads.
     demoAspect: 954 / 1502,
-    // Cover image shown on the player until it is played.
     demoPoster: `${import.meta.env.BASE_URL}demo/demo-nemotron-finetune-v1-poster.jpg`,
     readmore: "",
   },
+
+  {
+    id: "multimodal-model",
+    title: "Google's Paligemma (Multimodal LLM) from Scratch",
+    tagline: "Recreating Paligemma with Contrastive Learning from Scratch in PyTorch",
+    categories: ["from-scratch", "python", "multimodal", "llms", "image"],
+    image: `${import.meta.env.BASE_URL}projects/multimodal.png`,
+    github: "https://github.com/ivybot4/paligemma-scratch",
+    demo: "",
+    readmore: "",
+  },
+
   {
     id: "book-recommender",
     title: "NoraBot: Book Recommendation",
@@ -27,18 +36,8 @@ const cards = [
     github: "https://github.com/ivybot4/book-recommendation",
     demo: "",
   },
+  
   /*{
-    id: "mini-vllm",
-    title: "Mini vLLM from Scratch",
-    tagline: "LLM inference engine with paged KV cache and continuous batching",
-    categories: ["inference", "from-scratch", "python"],
-    image: `${import.meta.env.BASE_URL}projects/inference-eng.png`,
-    github: "",
-    demo: "",
-    readmore: "",
-  },*/
-
-    /*{
     id: "world-model",
     title: "World Model",
     tagline: "World model from scratch",
@@ -47,9 +46,8 @@ const cards = [
     github: "",
     demo: "",
     readmore: "",
-  },*/
-
-  /*{
+  },
+  {
     id: "aviation-vlm",
     title: "Aviation-VLM",
     tagline: "Fine-tuning a VLM to read FAA sectional charts",
@@ -59,31 +57,23 @@ const cards = [
     demo: "",
     readmore: "",
   },
+
   {
-    id: "multimodal-model",
-    title: "Multimodal Model",
-    tagline: "Multimodal vision-language model (PaliGemma) from scratch",
-    categories: ["from-scratch", "python"],
-    image: `${import.meta.env.BASE_URL}projects/multimodal.png`,
+    id: "mini-vllm",
+    title: "Mini vLLM from Scratch",
+    tagline: "LLM inference engine with paged KV cache and continuous batching",
+    categories: ["inference", "from-scratch", "python"],
+    image: `${import.meta.env.BASE_URL}projects/inference-eng.png`,
     github: "",
     demo: "",
     readmore: "",
-  },*/
-  /*{
-    id: "adam-optimizer",
-    title: "Adam Optimizer",
-    tagline: "Different optimizers implemented from scratch",
-    categories: ["from-scratch", "python"],
-    image: `${import.meta.env.BASE_URL}projects/adam-optimizer.png`,
-    github: "",
-    demo: "",
-    readmore: "",
-  },*/
+  },
   
-  /*{ something with LLM judge and AI Engineering}
-  an interactive platform to learn dsa by building games
-  like build minesweeper to learn bfs
   
+  1. LLM judge and evals
+  2. Coding agent
+  3. RLHF project: Math agent that tutors you and lives on your iPad
+  4. Computer games like tetris, snake, minesweeper etc 10 in Python, Go, Rust
   */
 ];
 
@@ -96,11 +86,13 @@ export const projects = cards.map((card) => {
 // Filter buttons above the Projects grid, in this order. A project can be in
 // several categories; a filter with no projects in it is hidden automatically.
 export const projectFilters = [
-  { id: "ai-engineering", label: "AI Engineering" },
+  { id: "ai-engineering", label: "LLM and Agentic AI" },
   { id: "inference", label: "Inference" },
   { id: "on-device", label: "On-Device" },
   { id: "from-scratch", label: "From Scratch" },
-  { id: "games", label: "Games" },
+  { id: "software-engineering", label: "Software Engineering"},
+  { id: "post-training-rl", label: "Post training and RL"},
+  { id: "classical-ml", label: "Machine Learning"}
 ];
 
 // Second, smaller grey row of filters under projectFilters.
@@ -108,7 +100,10 @@ export const projectSubFilters = [
   { id: "python", label: "Python" },
   { id: "audio", label: "Audio" },
   { id: "recommenders", label: "Recommenders" },
-  { id: "multimodal", label: "Multimodal"}
+  { id: "multimodal", label: "Multimodal"},
+  { id: "llms", label:"LLMs"},
+  { id: "image", label: "Image"},
+  { id: "full-stack", label:"Full Stack"}
 ];
 
 // Only projects with a write-up get a detail page (and a Details button).
