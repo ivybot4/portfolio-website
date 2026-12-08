@@ -3,6 +3,8 @@
 /* Experience card titles. Descriptions use Open Sans Condensed, bundled from
    @fontsource/open-sans-condensed in main.jsx (Google has retired that family). */
 @import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700&display=swap");
+/* Project write-up pages */
+@import url("https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

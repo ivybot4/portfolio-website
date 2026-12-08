@@ -125,8 +125,8 @@ export default function ProjectDetail() {
   const hasContents = topics.length > 0;
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#F8F2FA] px-4 py-6 font-body text-neutral-950 sm:px-6">
-      <div className={`mx-auto w-full ${hasContents ? "max-w-[1060px]" : "max-w-[900px]"}`}>
+    <main className="min-h-screen overflow-x-hidden bg-[#F8F2FA] px-4 py-6 font-ptserif text-neutral-950 sm:px-6">
+      <div className={`mx-auto w-full ${hasContents ? "max-w-[1160px]" : "max-w-[900px]"}`}>
         <BackLink />
 
         {/* HEADER: title, stack and links, kept compact so the write-up starts above the fold */}
@@ -152,7 +152,7 @@ export default function ProjectDetail() {
         <hr className="mt-6 border-neutral-400" />
 
         {/* Sidebar and write-up start together, under the title and link buttons */}
-        <div className={hasContents ? "mt-6 grid gap-x-14 lg:grid-cols-[220px_minmax(0,1fr)]" : "mt-6"}>
+        <div className={hasContents ? "mt-6 grid gap-x-8 lg:grid-cols-[220px_minmax(0,1fr)]" : "mt-6"}>
           {/* Sidebar: sticky on wide screens, a plain list above the write-up on smaller ones */}
           {hasContents && (
             <aside className="mb-8 lg:mb-0">
@@ -178,7 +178,7 @@ export default function ProjectDetail() {
               <>
                 {image && <hr className="mt-6 border-neutral-400" />}
 
-                <article className={`mx-auto max-w-[720px] ${image ? "mt-6" : ""}`}>
+                <article className={`${hasContents ? "" : "mx-auto max-w-[720px]"} ${image ? "mt-6" : ""}`}>
                   <Prose html={introHtml} />
 
                   {topics.map((topic) => (
