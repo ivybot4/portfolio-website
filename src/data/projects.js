@@ -36,7 +36,17 @@ const cards = [
     github: "https://github.com/ivybot4/book-recommendation",
     demo: "",
   },
-  
+
+  {
+    id: "task-scheduler-cpp",
+    title: "Task Scheduler in C++",
+    tagline: "Task graph with dependencies, a thread pool, and a parallel executor in C++17",
+    categories: ["software-engineering", "cpp"],
+    image: `${import.meta.env.BASE_URL}projects/task-scheduler-cpp.png`,
+    github: "https://github.com/ivybot4/task-scheduler-cpp",
+    demo: "",
+  },
+
   /*{
     id: "world-model",
     title: "World Model",
@@ -98,6 +108,7 @@ export const projectFilters = [
 // Second, smaller grey row of filters under projectFilters.
 export const projectSubFilters = [
   { id: "python", label: "Python" },
+  { id: "cpp", label: "C++" },
   { id: "audio", label: "Audio" },
   { id: "recommenders", label: "Recommenders" },
   { id: "multimodal", label: "Multimodal"},

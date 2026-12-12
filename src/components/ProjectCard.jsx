@@ -53,15 +53,11 @@ export default function ProjectCard({ project }) {
         <div className="group">{image}</div>
       )}
 
-      {/* Details, GitHub and Demo always show; one without a link yet is greyed out. */}
+      {/* Details and GitHub always show; one without a link yet is greyed out. Demo shows only when set. */}
       <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-[11px] sm:text-xs">
         <CardButton to={linked ? `/projects/${project.id}` : undefined}>Details</CardButton>
         <CardButton href={project.github}>GitHub</CardButton>
-        {project.demo ? (
-          <DemoLink project={project} className={`${BUTTON} hover:bg-black hover:text-white`} />
-        ) : (
-          <CardButton>Demo</CardButton>
-        )}
+        {project.demo && <DemoLink project={project} className={`${BUTTON} hover:bg-black hover:text-white`} />}
         {project.readmore && <CardButton href={project.readmore}>Read More</CardButton>}
       </div>
     </div>
